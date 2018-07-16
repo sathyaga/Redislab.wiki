@@ -1,4 +1,4 @@
-# Welcome to the Redislab wiki!
+# Redislab Exercise: Step by step
 
 
 1. First task was to install and configure Redis OSS on a Ubuntu instance running on AWS
